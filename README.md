@@ -1,0 +1,53 @@
+# @90ptrader Reel kit
+
+Template, artwork and weekly videos for @90ptrader. Trader P and his artwork belong to the author of *The 90% Trader*. All rights reserved.
+Fonts: Anton, Work Sans and Caveat, under the SIL Open Font License.
+
+## Make a week
+1. Write `weeks/YYYY-MM-DD.json` (the Monday it starts). `weeks/example.json` shows every visual type.
+2. `python3 template/build.py weeks/YYYY-MM-DD.json --stills`, then look at every scene in `/tmp/reels/sheet.jpg`. Fix any "text too long" warning.
+3. `python3 template/build.py weeks/YYYY-MM-DD.json` makes the finished MP4s in `YYYY-MM-DD/`. `--only 3` rebuilds one Reel.
+
+Needs Python with playwright and numpy, Chrome or Chromium, and ffmpeg.
+
+## Scene fields
+`secs`, `text` (use `<span class=r>` red, `<span class=g>` green), optional `sub` (red reply line), `visual`:
+- `art`: `page` 1-14, `x` crop position
+- `book`: the cover
+- `chart`: `direction` down/up/flat, `line` + `at` (0-100), `lineColor`, `buys` (candle numbers), `sticker`
+- `bars`: `mode` wild/steady, `label`
+- `note`: up to 4 short `lines` (allow 2+ seconds)
+- `calendar`: `month`, `day`, `sticker`
+- `button`: `label`, `note`
+- `number`: `from`, `to`, `prefix`, `suffix`, `label`, `color`
+
+## Artwork pages and crop
+1 daydreaming (50%) · 2 fake guru with cash (60%) · 3 checking the regulator badge (50%) · 4 coin toss (60%) · 5 writing the plan (42%) · 6 crystal ball and messy chart (38%) · 7 ticking a checklist (52%) · 8 shield and piggy bank (55%) · 9 missed bus (40%) · 10 walking away with coffee (60%) · 11 tired, with journal (38%) · 12 watching a locked stop line (72%) · 13 red and green arrows (50%) · 14 climbing green candles (40%)
+
+Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
+
+## Style rules
+- Faceless Reels only. 7 to 12 seconds, 4 to 7 scenes, about 2 seconds each.
+- Hook under 10 words. The last scene should loop back, land a punchline or ask for a send.
+- Funny, direct, slightly contrarian. Grade 6 reading level. Laugh at the habit, never the person.
+- No jargon, cliches or AI buzzwords (unlock, elevate, game-changer, delve).
+- Per week: 5 reach, 1 authority, 1 sales.
+- Never promise profits, imply the author is consistently profitable, give signals or trade calls, or promote brokers and prop firms.
+- Never invent a story, number, review or result about the author.
+- Any statistic needs a real source, checked at the time.
+- Captions: 2 to 4 short lines, a question or a "send this to", 3 hashtags. Only authority and sales posts mention the book.
+
+## Hooks already used
+Week of 2026-12-28:
+1. POV: one green trade and you're quitting your job
+2. A good trader needs to be broken
+3. Your stop loss works. You keep moving it.
+4. 8 years trading. Every mistake made.
+5. Your 2027 trading goal is already broken.
+6. Things traders say right before they lose
+7. Don't buy this book if you want signals.
+
+## Hooks to build next
+"I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a £49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Lose 50%. Now you need 100% to get back. (7) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)
+
+Numbers in brackets are book chapters: 1 easy money, 2 scams and fake gurus, 3 beginner's luck, 4 no plan, 5 indicators, 6 ego, 7 leverage, 8 FOMO and overtrading, 9 fighting the market, 10 journaling and data, 11 illusion of control, 12 the turning point.

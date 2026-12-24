@@ -1,0 +1,12 @@
+{"reels":[
+ {"slug":"visual-types","caption":"Shows every visual type. Not for posting.","scenes":[
+  {"secs":1,"text":"Art plus <span class=r>red</span> and <span class=g>green</span> words","visual":{"type":"art","page":2,"x":"60%"}},
+  {"secs":1,"text":"“Falling chart.”","sub":"With a reply line.","visual":{"type":"chart","direction":"down","line":"HERE","at":56}},
+  {"secs":1,"text":"Rising chart, buys, sticker","visual":{"type":"chart","direction":"up","buys":[10,16,22],"sticker":"TOO LATE"}},
+  {"secs":1,"text":"Wild bars","visual":{"type":"bars","mode":"wild","label":"YOUR TRADE SIZE"}},
+  {"secs":1,"text":"Steady bars","visual":{"type":"bars","mode":"steady"}},
+  {"secs":2,"text":"Handwritten note","visual":{"type":"note","lines":["My rules:","1. One setup","2. One size","3. Go outside"]}},
+  {"secs":1,"text":"Calendar","visual":{"type":"calendar","month":"January","day":25,"sticker":"£400 TO GO"}},
+  {"secs":1,"text":"Button press","visual":{"type":"button","label":"Buy","note":"No setup here."}},
+  {"secs":1,"text":"Big number","visual":{"type":"number","from":0,"to":100,"suffix":"%","label":"to get back to even after losing 50%"}},
+  {"secs":1,"text":"The book.<br><span class=g>Link in bio.</span>","visual":{"type":"book"}}]}]}
