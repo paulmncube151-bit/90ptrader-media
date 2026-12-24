@@ -14,7 +14,10 @@ def sound(path,L,cuts):
     def add(t,x):
         i=int(t*SR);x=x[:max(0,len(a)-i)];a[i:i+len(x)]+=x
     T=np.arange(int(.35*SR))/SR;kick=np.sin(2*np.pi*(48*T+6*(1-np.exp(-T*28))))*np.exp(-T*11);U=np.arange(int(.05*SR))/SR;hat=np.diff(r.normal(size=len(U)+1))*np.exp(-U*120);M=np.arange(int(.9*SR))/SR
-    for i in range(int(L*2)): add(i*.5,kick*(.42 if i%2==0 else .2));add(i*.5+.25,hat*.03)
+    B=60/105  # tempo: 105 bpm, chosen by the author; 2-second cuts land on the beat or half-beat
+    for i in range(int(L/B)+1):
+        if i*B<L-.05: add(i*B,kick*(.42 if i%2==0 else .2))
+        if (i+.5)*B<L-.05: add((i+.5)*B,hat*.03)
     for i,t in enumerate(cuts):
         add(t,kick*.55)
         for m in(1,1.5,2): add(t,.07/m*np.sin(2*np.pi*[196,174.6,155.6,146.8][i%4]*m*M)*np.exp(-M*3)*np.minimum(1,M*200))
