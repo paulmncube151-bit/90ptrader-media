@@ -70,6 +70,11 @@ Group chat with Ego, FOMO, Fear and Stop Loss (Stop Loss gets muted) · Voicemai
 - Any statistic needs a real source, checked at the time.
 - Captions: 2 to 4 short lines, a question or a "send this to", 3 hashtags. Only authority and sales posts mention the book.
 
+## Finished Reels not posted yet
+In `2026-week-1-v2/` (don't delete these four until they are used). They are drafts in Metricool, held back on 29 December 2026 when the author cut the week to three. They are not failed posts.
+- `Dont-buy-this-book.mp4`: sales, for Monday 18 January 2027
+- `One-green-trade.mp4`, `Moving-stop-euro.mp4`, `Things-traders-say.mp4`: spares for any Monday
+
 ## Hooks already used
 Week of 2026-12-28:
 1. POV: one green trade and you're quitting your job
