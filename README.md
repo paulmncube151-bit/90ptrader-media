@@ -37,6 +37,9 @@ Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 Use it for one or two of the seven Reels each week, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is approved but not posted yet, so use it once in the week of 4 January 2027, then add it to the used hooks.
 Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
 
+## Ego chat (sample, waiting for the author's approval; don't use in a weekly batch until the project doc says it is approved)
+Trader P messages his ego. One pitfall per Reel: the ego pushes, he resists, he gives in, it goes wrong, the ego goes offline or changes the subject. Copy `weeks/chat-example.json` (`"kind":"chat"`), then use `template/split.py` as above. Keep messages under 30 characters. Never copy a real messaging app's look.
+
 ## Style rules
 - Money is in euros (€), as the author asked on 29 December 2026.
 - Faceless Reels only. 7 to 12 seconds, 4 to 7 scenes, about 2 seconds each.

@@ -1,0 +1,18 @@
+{"kind":"chat","secs":15,"foot":"Example numbers","contact":"MY EGO","offline":11.2,"check":[0,1.6,3.3,4.8,6.4,7.6,9,10.6,11.5,14.5],
+"heads":[[0,"When your *ego*\nhas your number"],[12.4,"Your ego is never\nthere *for the exit.*"]],
+"msgs":[
+{"t":-1,"who":"ego","text":"You seeing this?"},
+{"t":1.1,"who":"ego","text":"It's up 12%. Without you."},
+{"t":2.5,"who":"me","text":"I missed it. It's fine."},
+{"t":3.9,"who":"ego","text":"Everyone's in but you."},
+{"t":5.2,"who":"me","text":"But there's no setup."},
+{"t":6.4,"who":"ego","text":"The setup is MONEY."},
+{"t":7.6,"who":"me","text":"Ok I'm in"},
+{"t":8.3,"who":"sys","text":"YOU BOUGHT THE TOP"},
+{"t":9.4,"who":"me","text":"It's dropping. Now what?"},
+{"t":10.5,"who":"me","text":"Hello??"},
+{"t":11.4,"who":"sys","text":"YOUR EGO IS OFFLINE"}],
+"me":[[-2,"calm"],[7.6,"greedy"],[8.4,"panic"],[12.4,"gutted"]],
+"ego":[[-2,"smug"],[6.4,"greedy"],[8.4,"smug"],[11.2,"asleep"]],
+"price":[{"t":0,"v":0.55,"label":"The trade you missed","text":"+12%","color":"green"},{"t":4,"v":0.75,"label":"The trade you missed","text":"+15%","color":"green"},{"t":8.3,"v":1,"label":"Your trade","color":"red","count":[0,180,3.6]},{"t":12,"v":0.12,"end":0.08,"label":"Your trade","text":"−€180","color":"red"}],
+"hits":[8.3,11.3]}
