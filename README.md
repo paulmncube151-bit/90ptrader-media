@@ -37,8 +37,23 @@ Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 Use it for one or two of the seven Reels each week, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is approved but not posted yet, so use it once in the week of 4 January 2027, then add it to the used hooks.
 Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
 
-## Ego chat (sample, waiting for the author's approval; don't use in a weekly batch until the project doc says it is approved)
+## Ego chat (approved by the author, 29 December 2026)
+One every week, on Wednesday, as one of the seven Reels. Episodes, in this order (tick them off as they are approved):
+1. Chasing a trade: `weeks/chat-example.json`, approved, for Wed 6 January 2027. "The setup is MONEY."
+2. Moving your stop: "It's not a loss until you close it."
+3. Revenge trading: "We're not ending the day red."
+4. Trading too big: "Small size is for small people."
+5. Closing winners early: "Grab the €10. Quick."
+6. Beginner's luck: "Three wins. Quit your job."
+7. Too many indicators: "One more line on the chart."
+8. Not journaling: "Don't write that one down."
+9. Ending: he answers "No setup. No trade." and blocks his ego. Leads to the book.
+After that, write new episodes. Give each one a different punchline, not always the ego going offline.
+
 Trader P messages his ego. One pitfall per Reel: the ego pushes, he resists, he gives in, it goes wrong, the ego goes offline or changes the subject. Copy `weeks/chat-example.json` (`"kind":"chat"`), then use `template/split.py` as above. Keep messages under 30 characters. Never copy a real messaging app's look.
+
+## Ideas not approved yet
+Group chat with Ego, FOMO, Fear and Stop Loss (Stop Loss gets muted) · Voicemail from your account balance ("Hi, it's me. What's left of me.")
 
 ## Style rules
 - Money is in euros (€), as the author asked on 29 December 2026.
