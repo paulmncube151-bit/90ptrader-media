@@ -33,7 +33,8 @@ Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 ## Trader P faces
 `template/faces/`: calm, smug, happy, asleep, greedy, angry, panic, gutted. Cut-outs with a clear background, made from page 9. The rig is in `template/rig/` (cut.py, then faces.py); add a new face there.
 
-## Split screen (sample, waiting for the author's approval; don't use in a weekly batch until the project doc says it is approved)
+## Split screen (approved by the author, 29 December 2026)
+Use it for one or two of the seven Reels each week, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same £20 loss.") is approved but not posted yet, so use it once in the week of 4 January 2027, then add it to the used hooks.
 Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
 
 ## Style rules
