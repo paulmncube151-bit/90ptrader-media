@@ -8,7 +8,11 @@ Fonts: Anton, Work Sans and Caveat, under the SIL Open Font License.
 2. `python3 template/build.py weeks/YYYY-MM-DD.json --stills`, then look at every scene in `/tmp/reels/sheet.jpg`. Fix any "text too long" warning.
 3. `python3 template/build.py weeks/YYYY-MM-DD.json` makes the finished MP4s in `YYYY-MM-DD/`. `--only 3` rebuilds one Reel.
 
-Needs Python with playwright and numpy, Chrome or Chromium, and ffmpeg.
+Needs Python with playwright, numpy and scipy, Chrome or Chromium, and ffmpeg. For the music:
+`apt-get update && apt-get install -y fluid-soundfont-gm` and `pip install --break-system-packages --no-deps tinysoundfont`
+
+## Music
+`template/music.py`. Default is `dark` (piano, strings, deep bass): the author picked it on 29 December 2026 over `lofi` and `sneaky`. Use it for every Reel unless he asks for another. A Reel can override it with `"music"` next to `slug`. Vary the tune now and then, but keep the same feel and instruments. Keep most of the sound above 200 Hz, because phone speakers can't play deep bass. The soundfont is FluidR3 GM (MIT licence).
 
 ## Scene fields
 `secs`, `text` (use `<span class=r>` red, `<span class=g>` green), optional `sub` (red reply line), `visual`:
