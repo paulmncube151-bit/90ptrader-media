@@ -3,6 +3,9 @@
 Template, artwork and weekly videos for @90ptrader. Trader P and his artwork belong to the author of *The 90% Trader*. All rights reserved.
 Fonts: Anton, Work Sans and Caveat, under the SIL Open Font License.
 
+## The week (three Reels, as the author asked on 29 December 2026)
+Monday: a usual Reel, rotating authority, authority, sales. Wednesday: an ego chat. Friday: a split screen.
+
 ## Make a week
 1. Write `weeks/YYYY-MM-DD.json` (the Monday it starts). `weeks/example.json` shows every visual type.
 2. `python3 template/build.py weeks/YYYY-MM-DD.json --stills`, then look at every scene in `/tmp/reels/sheet.jpg`. Fix any "text too long" warning.
@@ -34,11 +37,11 @@ Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 `template/faces/`: calm, smug, happy, asleep, greedy, angry, panic, gutted. Cut-outs with a clear background, made from page 9. The rig is in `template/rig/` (cut.py, then faces.py); add a new face there.
 
 ## Split screen (approved by the author, 29 December 2026)
-Use it for one or two of the seven Reels each week, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is approved but not posted yet, so use it once in the week of 4 January 2027, then add it to the used hooks.
+One every Friday, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is approved but not posted yet, so use it on Friday 8 January 2027, then add it to the used hooks.
 Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
 
 ## Ego chat (approved by the author, 29 December 2026)
-One every week, on Wednesday, as one of the seven Reels. Episodes, in this order (tick them off as they are approved):
+One every Wednesday. Episodes, in this order (tick them off as they are approved):
 1. Chasing a trade: `weeks/chat-example.json`, approved, for Wed 6 January 2027. "The setup is MONEY."
 2. Moving your stop: "It's not a loss until you close it."
 3. Revenge trading: "We're not ending the day red."
@@ -57,11 +60,11 @@ Group chat with Ego, FOMO, Fear and Stop Loss (Stop Loss gets muted) · Voicemai
 
 ## Style rules
 - Money is in euros (€), as the author asked on 29 December 2026.
-- Faceless Reels only. 7 to 12 seconds, 4 to 7 scenes, about 2 seconds each.
+- Faceless Reels only. 7 to 15 seconds, 4 to 7 scenes, about 2 seconds each.
 - Hook under 10 words. The last scene should loop back, land a punchline or ask for a send.
 - Funny, direct, slightly contrarian. Grade 6 reading level. Laugh at the habit, never the person.
 - No jargon, cliches or AI buzzwords (unlock, elevate, game-changer, delve).
-- Per week: 5 reach, 1 authority, 1 sales.
+- Over three weeks: 6 reach (ego chats and split screens), 2 authority, 1 sales.
 - Never promise profits, imply the author is consistently profitable, give signals or trade calls, or promote brokers and prop firms.
 - Never invent a story, number, review or result about the author.
 - Any statistic needs a real source, checked at the time.
