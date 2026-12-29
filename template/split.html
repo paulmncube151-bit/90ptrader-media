@@ -19,7 +19,7 @@ function panel(p,Y,t){const H=520,L=p.losses,lost=L.filter(l=>t>=l[1]),last=lost
  if(shut){const a=E((t-p.shut)/.25);x.save();x.translate(705,Y+325);x.scale(1.3-.3*a,1.3-.3*a);x.globalAlpha=a;rr(-205,-48,410,96,16,G);txt('DONE FOR TODAY',0,5,'400 54px AN',N,'center',370);x.restore()}
  else if(l[3]){const a=E((t-l[0])/.2),s=.88+k*.06;x.save();x.translate(X1,Y+140);x.scale(a*s,a*s);x.font='400 50px AN';const w=x.measureText(l[3]).width+44;rr(-w,-36,w,72,12,R);txt(l[3],-w/2,3,'400 50px AN',N,'center');x.restore()}
  // balance
- let bal=p.start;for(const q of L)bal-=q[2]*E((t-q[1])/.35);const bad=p.start-bal>50;txt('£'+Math.round(bal).toLocaleString('en-GB'),X0,Y+146,'400 128px AN',bad?R:C);
+ let bal=p.start;for(const q of L)bal-=q[2]*E((t-q[1])/.35);const bad=p.start-bal>50;txt('€'+Math.round(bal).toLocaleString('en-GB'),X0,Y+146,'400 128px AN',bad?R:C);
  txt(p.name,X0,Y+44,'800 36px WS',p.good?G:R);
  // Trader P
  const f=at(p.faces,t),pop=E((t-f[0])/.22),z=(f[0]?.94+.06*pop:1),nerv=f[1]=='panic'?4*Math.sin(t*70):0,br=f[1]=='asleep'?7*Math.sin(t*2.6):3*Math.sin(t*4);x.save();x.translate(235+nerv,Y+H+20);x.rotate(f[1]=='asleep'?.05:f[1]=='gutted'?.04:0);x.scale(z,z*(1+br/900));const w=560;x.drawImage(I[f[1]],0,0,876,800,-w/2+14,-w*800/876,w,w*800/876);x.restore();

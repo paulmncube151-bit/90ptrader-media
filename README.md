@@ -34,10 +34,11 @@ Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 `template/faces/`: calm, smug, happy, asleep, greedy, angry, panic, gutted. Cut-outs with a clear background, made from page 9. The rig is in `template/rig/` (cut.py, then faces.py); add a new face there.
 
 ## Split screen (approved by the author, 29 December 2026)
-Use it for one or two of the seven Reels each week, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same £20 loss.") is approved but not posted yet, so use it once in the week of 4 January 2027, then add it to the used hooks.
+Use it for one or two of the seven Reels each week, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is approved but not posted yet, so use it once in the week of 4 January 2027, then add it to the used hooks.
 Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
 
 ## Style rules
+- Money is in euros (€), as the author asked on 29 December 2026.
 - Faceless Reels only. 7 to 12 seconds, 4 to 7 scenes, about 2 seconds each.
 - Hook under 10 words. The last scene should loop back, land a punchline or ask for a send.
 - Funny, direct, slightly contrarian. Grade 6 reading level. Laugh at the habit, never the person.
@@ -59,6 +60,6 @@ Week of 2026-12-28:
 7. Don't buy this book if you want signals.
 
 ## Hooks to build next
-"I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a £49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Lose 50%. Now you need 100% to get back. (7) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)
+"I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Lose 50%. Now you need 100% to get back. (7) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)
 
 Numbers in brackets are book chapters: 1 easy money, 2 scams and fake gurus, 3 beginner's luck, 4 no plan, 5 indicators, 6 ego, 7 leverage, 8 FOMO and overtrading, 9 fighting the market, 10 journaling and data, 11 illusion of control, 12 the turning point.

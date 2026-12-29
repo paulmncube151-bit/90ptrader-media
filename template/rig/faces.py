@@ -28,7 +28,7 @@ F={
   p('M605 1000Q770 1060 948 985Q955 1110 850 1160Q700 1190 630 1080Q610 1040 605 1000Z',12,'#3a0a08')+p('M618 1012Q770 1064 940 998L934 1040Q780 1098 632 1062Z',6,W)+p('M700 1150Q770 1100 860 1140Q780 1172 700 1150Z',4,'#a83a30')+p('M585 985Q600 1000 622 1000',9),
 'gutted':brow((500,650,775,570,10),(1015,620,900,568,6))+eye(640,790,100,70,10,20,40,.36,-16)+eye(940,792,68,64,4,20,36,.36,14)+p('M560 880Q640 905 710 878',6)+p('M905 880Q940 892 975 876',6)+
   p('M660 1115Q780 1025 915 1095',13)+p('M770 1150Q815 1138 855 1150',7),
-'greedy':brow((505,610,775,545,44),(1012,580,900,540,26))+''.join(f'<ellipse cx={x} cy=780 rx={r} ry=88 fill=#2BD576 stroke="{K}" stroke-width=11 /><text x={x} y=832 font-family=AN font-size=146 text-anchor=middle fill="{K}" textLength={r*1.05} lengthAdjust=spacingAndGlyphs>£</text>' for x,r in((638,100),(938,68)))+
+'greedy':brow((505,610,775,545,44),(1012,580,900,540,26))+''.join(f'<ellipse cx={x} cy=780 rx={r} ry=88 fill=#2BD576 stroke="{K}" stroke-width=11 /><text x={x} y=832 font-family=AN font-size=146 text-anchor=middle fill="{K}" textLength={r*1.05} lengthAdjust=spacingAndGlyphs>€</text>' for x,r in((638,100),(938,68)))+
   p('M605 1010Q770 1060 948 995Q940 1100 850 1132Q700 1150 632 1075Q610 1040 605 1010Z',12,W)+p('M622 1052Q780 1092 938 1040',6)+''.join(p(f'M{x} {1030+abs(x-770)*-.02}L{x} {1130}',5) for x in(700,770,840)),
 'asleep':brow((505,655,775,625,34),(1012,625,900,612,20))+p('M540 790Q640 855 742 795',15)+p('M880 795Q940 845 1000 790',14)+f'<ellipse cx=800 cy=1075 rx=48 ry=42 fill=#3a0a08 stroke="{K}" stroke-width=11 />'+
   ''.join(f'<text x={x} y={y} font-family=AN font-size={s} fill=#F6EFDD stroke="{K}" stroke-width=14 paint-order=stroke>Z</text>' for x,y,s in((1035,520,110),(1110,380,150))),
