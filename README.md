@@ -30,6 +30,12 @@ Needs Python with playwright, numpy and scipy, Chrome or Chromium, and ffmpeg. F
 
 Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 
+## Trader P faces
+`template/faces/`: calm, smug, happy, asleep, greedy, angry, panic, gutted. Cut-outs with a clear background, made from page 9. The rig is in `template/rig/` (cut.py, then faces.py); add a new face there.
+
+## Split screen (sample, waiting for the author's approval; don't use in a weekly batch until the project doc says it is approved)
+Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
+
 ## Style rules
 - Faceless Reels only. 7 to 12 seconds, 4 to 7 scenes, about 2 seconds each.
 - Hook under 10 words. The last scene should loop back, land a punchline or ask for a send.

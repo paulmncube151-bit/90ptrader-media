@@ -1,0 +1,5 @@
+{"secs":12,"foot":"Example numbers","check":[0,1.9,2.4,3.3,4.6,5.9,7.3,8.9,9.2,11.5],
+"heads":[[0,"Two traders.\nSame *£20* loss."],[2.7,"One of them\n*couldn't let it go.*"],[9.4,"The £20 didn't hurt.\n*The next 4 trades did.*"]],
+"panels":[
+{"name":"TRADER P, WITH A PLAN","good":true,"start":1000,"shut":3.4,"losses":[[0,2,20]],"faces":[[0,"calm"],[3.4,"smug"],[5.2,"asleep"],[9.4,"happy"]],"says":[[0,""],[2.15,"That's my stop."],[5.2,""],[9.4,"Slept great."]]},
+{"name":"TRADER P, NO PLAN","start":1000,"losses":[[0,2,20,""],[2.9,4,40,"SIZE X2"],[4.5,5.5,80,"SIZE X4"],[6,7,160,"SIZE X8"],[7.5,8.5,320,"SIZE X16"]],"faces":[[0,"calm"],[2.05,"angry"],[4.5,"greedy"],[5.55,"angry"],[6,"panic"],[8.6,"gutted"]],"says":[[0,""],[2.15,"I'll win it back."],[4.05,"One more."],[5.55,"It HAS to turn."],[7.05,"PLEASE."],[8.6,"I'm down £620."]]}]}

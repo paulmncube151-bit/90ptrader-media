@@ -1,0 +1,32 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:AN;src:url(anton.ttf)}@font-face{font-family:WS;src:url(ws.woff2);font-weight:100 900}body{margin:0;background:#0E1424}</style><canvas id=c width=1080 height=1920 style="display:block"></canvas><script>
+const G='#2BD576',R='#FF4D5E',C='#F6EFDD',N='#0E1424',M='#A9B2C7',x=c.getContext('2d'),cl=v=>Math.max(0,Math.min(1,v)),E=v=>1-Math.pow(1-cl(v),3),I={};
+let D;async function setup(d){D=d;await Promise.all(['400 20px AN','700 20px WS'].map(f=>document.fonts.load(f)));const names=new Set(D.panels.flatMap(p=>p.faces.map(f=>f[1])));await Promise.all([...names].map(n=>{I[n]=new Image();I[n].src=`faces/${n}.png`;return I[n].decode()}));return D.secs}
+const at=(a,t)=>a.filter(e=>t>=e[0]).pop();
+function rr(X,Y,w,h,r,f){x.fillStyle=f;x.beginPath();x.roundRect(X,Y,w,h,r);x.fill()}
+function txt(s,X,Y,f,col,al='left',max){x.font=f;x.fillStyle=col;x.textAlign=al;x.textBaseline='middle';x.fillText(s,X,Y,max)}
+function wrap(s,w){const o=[];for(const para of s.split('\n')){let l='';for(const k of para.split(' ')){const q=l?l+' '+k:k;if(x.measureText(q).width>w&&l){o.push(l);l=k}else l=q}o.push(l)}return o}
+// one trade: price path 0..1, ends on the stop at 0
+const path=(u,k)=>{const w=[.10,.16,.07,.13,.09][k%5];return cl(.62*(1-Math.pow(u,1.5))+w*Math.sin(u*9+k*2.1)*(1-u)+.03*Math.sin(u*41+k)*(1-u))};
+function panel(p,Y,t){const H=520,L=p.losses,lost=L.filter(l=>t>=l[1]),last=lost[lost.length-1],since=last?t-last[1]:9,sh=since<.35&&lost.length>1?(1-since/.35)*16*Math.sin(since*95):0;
+ x.save();x.translate(sh,0);rr(40,Y,1000,H,28,'#121B30');x.save();x.beginPath();x.roundRect(40,Y,1000,H,28);x.clip();
+ if(since<.4)rr(40,Y,1000,H,0,`rgba(255,77,94,${.30*(1-since/.4)})`);
+ // chart
+ const X0=452,X1=958,Yt=Y+232,Yb=Y+425,shut=p.shut&&t>=p.shut;x.globalAlpha=shut?.25:1;
+ x.strokeStyle='#22304f';x.lineWidth=2;for(let i=0;i<4;i++){x.beginPath();x.moveTo(X0,Yt+i*64);x.lineTo(X1,Yt+i*64);x.stroke()}
+ const k=L.findIndex((l,i)=>t<(L[i+1]?.[0]??1e9)),l=L[k],u=cl((t-l[0])/(l[1]-l[0]));
+ x.strokeStyle=R;x.lineWidth=4;x.setLineDash([14,10]);x.beginPath();x.moveTo(X0,Yb);x.lineTo(X1,Yb);x.stroke();x.setLineDash([]);
+ const px=v=>X0+(X1-X0-14)*v,py=v=>Yb-(Yb-Yt)*path(v,k);x.strokeStyle=u>=1?R:C;x.lineWidth=8;x.lineJoin='round';x.lineCap='round';x.beginPath();for(let i=0;i<=60*u;i++)x.lineTo(px(i/60),py(i/60));x.lineTo(px(u),py(u));x.stroke();x.fillStyle=u>=1?R:C;x.beginPath();x.arc(px(u),py(u),13,0,7);x.fill();x.globalAlpha=1;
+ if(shut){const a=E((t-p.shut)/.25);x.save();x.translate(705,Y+325);x.scale(1.3-.3*a,1.3-.3*a);x.globalAlpha=a;rr(-205,-48,410,96,16,G);txt('DONE FOR TODAY',0,5,'400 54px AN',N,'center',370);x.restore()}
+ else if(l[3]){const a=E((t-l[0])/.2),s=.88+k*.06;x.save();x.translate(X1,Y+140);x.scale(a*s,a*s);x.font='400 50px AN';const w=x.measureText(l[3]).width+44;rr(-w,-36,w,72,12,R);txt(l[3],-w/2,3,'400 50px AN',N,'center');x.restore()}
+ // balance
+ let bal=p.start;for(const q of L)bal-=q[2]*E((t-q[1])/.35);const bad=p.start-bal>50;txt('£'+Math.round(bal).toLocaleString('en-GB'),X0,Y+146,'400 128px AN',bad?R:C);
+ txt(p.name,X0,Y+44,'800 36px WS',p.good?G:R);
+ // Trader P
+ const f=at(p.faces,t),pop=E((t-f[0])/.22),z=(f[0]?.94+.06*pop:1),nerv=f[1]=='panic'?4*Math.sin(t*70):0,br=f[1]=='asleep'?7*Math.sin(t*2.6):3*Math.sin(t*4);x.save();x.translate(235+nerv,Y+H+20);x.rotate(f[1]=='asleep'?.05:f[1]=='gutted'?.04:0);x.scale(z,z*(1+br/900));const w=560;x.drawImage(I[f[1]],0,0,876,800,-w/2+14,-w*800/876,w,w*800/876);x.restore();
+ // what he says
+ const q=at(p.says,t);if(q&&q[1]){const a=E((t-q[0])/.18);x.font='700 38px WS';const s=q[1],w=x.measureText(s).width+48;x.save();x.translate(X0-10,Y+474);x.globalAlpha=a;x.scale(.9+.1*a,.9+.1*a);rr(0,-36,w,66,18,C);x.fillStyle=C;x.beginPath();x.moveTo(6,-14);x.lineTo(-24,-22);x.lineTo(10,10);x.fill();txt(s,24,-2,'700 38px WS',N);x.restore()}
+ x.restore();x.strokeStyle=p.good?G:R;x.lineWidth=5;x.beginPath();x.roundRect(40,Y,1000,H,28);x.stroke();x.restore()}
+function draw(t){x.fillStyle=N;x.fillRect(0,0,1080,1920);const h=at(D.heads,t),a=h[0]?E((t-h[0])/.18):1;
+ x.save();x.translate(56,335);x.scale(.92+.08*a,.92+.08*a);x.font='400 96px AN';const ls=h[1].split('\n');ls.forEach((s,i)=>{let X=0;const y=(i-(ls.length-1)/2)*112;x.font='400 96px AN';for(const seg of s.split(/(\*[^*]+\*)/)){const red=seg[0]=='*';const v=(red?seg.slice(1,-1):seg).toUpperCase();txt(v,X,y,'400 96px AN',red?R:C);X+=x.measureText(v).width}if(X>960)window.over=s});x.restore();
+ panel(D.panels[0],500,t);panel(D.panels[1],1044,t);txt('@90ptrader',56,1612,'600 32px WS',M);txt(D.foot||'',960,1612,'600 28px WS',M,'right')}
+</script>
