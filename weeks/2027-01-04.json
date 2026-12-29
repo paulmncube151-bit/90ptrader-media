@@ -1,0 +1,8 @@
+{"reels":[
+ {"slug":"Mon-Lose-50","caption":"See the week's captions file.","scenes":[
+  {"secs":2,"text":"You lose <span class=r>50%.</span> What gets you back?","visual":{"type":"art","page":6,"x":"38%"}},
+  {"secs":1.6,"text":"“50%. Obviously.”","sub":"Nope.","visual":{"type":"art","page":1,"x":"50%"}},
+  {"secs":2.2,"text":"€1,000 drops <span class=r>50%.</span>","visual":{"type":"number","from":1000,"to":500,"prefix":"€","label":"left in your account","color":"red"}},
+  {"secs":2.2,"text":"Now make <span class=g>50%.</span>","visual":{"type":"number","from":500,"to":750,"prefix":"€","label":"still €250 short"}},
+  {"secs":2.2,"text":"You need <span class=r>100%.</span>","visual":{"type":"number","from":0,"to":100,"suffix":"%","label":"just to get back to €1,000"}},
+  {"secs":2.3,"text":"Protect the account <span class=g>first.</span>","visual":{"type":"art","page":8,"x":"55%"}}]}]}

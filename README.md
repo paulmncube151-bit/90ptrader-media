@@ -37,12 +37,12 @@ Trader P is the hero who gets it wrong. The guru on page 2 is the villain.
 `template/faces/`: calm, smug, happy, asleep, greedy, angry, panic, gutted. Cut-outs with a clear background, made from page 9. The rig is in `template/rig/` (cut.py, then faces.py); add a new face there.
 
 ## Split screen (approved by the author, 29 December 2026)
-One every Friday, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is approved but not posted yet, so use it on Friday 8 January 2027, then add it to the used hooks.
+One every Friday, always with a new story. Ideas: moving your stop vs leaving it; closing a winner early vs letting it run; chasing a trade vs waiting for the next one. The example ("Two traders. Same €20 loss.") is used on Friday 8 January 2027, so don't use it again.
 Same trade, two traders. Copy `weeks/split-example.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Losses are `[start, end, amount, badge]`; faces and speech are `[time, value]`.
 
 ## Ego chat (approved by the author, 29 December 2026)
 One every Wednesday. Episodes, in this order (tick them off as they are approved):
-1. Chasing a trade: `weeks/chat-example.json`, approved, for Wed 6 January 2027. "The setup is MONEY."
+1. DONE, Wed 6 January 2027. Chasing a trade: `weeks/chat-example.json`. "The setup is MONEY."
 2. Moving your stop: "It's not a loss until you close it."
 3. Revenge trading: "We're not ending the day red."
 4. Trading too big: "Small size is for small people."
@@ -85,7 +85,12 @@ Week of 2026-12-28:
 6. Things traders say right before they lose
 7. Don't buy this book if you want signals.
 
+Week of 2027-01-04 (approved 29 December 2026):
+1. You lose 50%. What gets you back?
+2. When your ego has your number (ego chat 1)
+3. Two traders. Same €20 loss. (split screen)
+
 ## Hooks to build next
-"I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Lose 50%. Now you need 100% to get back. (7) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)
+"I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)
 
 Numbers in brackets are book chapters: 1 easy money, 2 scams and fake gurus, 3 beginner's luck, 4 no plan, 5 indicators, 6 ego, 7 leverage, 8 FOMO and overtrading, 9 fighting the market, 10 journaling and data, 11 illusion of control, 12 the turning point.
