@@ -16,6 +16,8 @@ with sync_playwright() as p:
     for f in range(round(L*30)): pg.evaluate(f'draw({f/30})');ff.stdin.write(pg.screenshot(type='jpeg',quality=92))
     ff.stdin.close();assert ff.wait()==0;b.close()
 music.render(T/'a.wav',L,[],D.get('music','dark'));sr,a=wavfile.read(T/'a.wav');a=a/32768*.8
+if 'mute' in D:   # music drops out, for example after a crash
+    q=np.arange(len(a))/sr;m0,m1=D['mute'];a=a*(1-.93*np.clip(np.minimum((q-m0)/.06,(m1-q)/.8),0,1))[:,None]
 for i,t in enumerate(D['hits'] if 'hits' in D else sorted({l[1] for q in D['panels'] for l in q['losses']})):   # falling "lost it" tone, bigger each time
     u=np.arange(int(.45*sr))/sr;w=np.sin(2*np.pi*(520*u-420*u**2))*np.exp(-u*7)*np.minimum(1,u*300)*(.16+.03*i)+np.sin(2*np.pi*95*u)*np.exp(-u*12)*.22
     k=int(t*sr);w=w[:len(a)-k];a[k:k+len(w)]+=w[:,None]

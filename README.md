@@ -56,7 +56,7 @@ After that, write new episodes. Give each one a different punchline, not always 
 Trader P messages his ego. One pitfall per Reel: the ego pushes, he resists, he gives in, it goes wrong, the ego goes offline or changes the subject. Copy `weeks/chat-example.json` (`"kind":"chat"`), then use `template/split.py` as above. Keep messages under 30 characters. Never copy a real messaging app's look.
 
 ## True stories (approved by the author, 30 December 2026)
-Real mistakes from the author's own trading, for the Monday slot. `"kind":"story"`: copy `weeks/story-100-trades.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Use only what the author told you; mark made-up euro amounts as examples on screen. Never flash the picture faster than three times a second.
+Real mistakes from the author's own trading, for the Monday slot. `"kind":"story"`: copy `weeks/story-100-trades.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Use only what the author told you; mark made-up euro amounts as examples on screen. A group chat story: copy `weeks/story-signal-group.json` (`"kind":"chat","group":true`; `from` names a member, `party` is confetti, `crash` shakes the screen, `mute` drops the music). Never flash the picture faster than three times a second.
 
 ## Ideas not approved yet
 Group chat with Ego, FOMO, Fear and Stop Loss (Stop Loss gets muted) · Voicemail from your account balance ("Hi, it's me. What's left of me.")
@@ -75,7 +75,7 @@ Group chat with Ego, FOMO, Fear and Stop Loss (Stop Loss gets muted) · Voicemai
 
 ## Finished Reels not posted yet
 In `2026-week-1-v2/` (don't delete these four until they are used). They are drafts in Metricool, held back on 29 December 2026 when the author cut the week to three. They are not failed posts.
-- `Dont-buy-this-book.mp4`: sales, for Monday 18 January 2027
+- `Dont-buy-this-book.mp4`: sales, scheduled for Monday 25 January 2027
 - `One-green-trade.mp4`, `Moving-stop-euro.mp4`, `Things-traders-say.mp4`: spares for any Monday
 
 ## Hooks already used
@@ -95,6 +95,12 @@ Week of 2027-01-04 (approved 29 December 2026):
 
 Week of 2027-01-11:
 1. Up 40% yesterday. €0 today. (true story 1, approved 30 December 2026)
+
+Week of 2027-01-18:
+1. "They're never wrong." So I went all in. (true story 2, approved 30 December 2026)
+
+Week of 2027-01-25:
+1. Don't buy this book if you want signals. (sales, moved here on 30 December 2026)
 
 ## Hooks to build next
 "I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)

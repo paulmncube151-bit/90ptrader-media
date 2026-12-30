@@ -1,0 +1,234 @@
+{
+"kind": "chat",
+"group": true,
+"secs": 18.6,
+"foot": "True story. Chat and amounts are examples.",
+"contact": "ROCKET LADS VIP",
+"offline": 99,
+"crash": 8.4,
+"party": [
+3.4,
+8.4
+],
+"states": [
+[
+-2,
+"Paid members only"
+],
+[
+3.2,
+"Everyone is typing..."
+],
+[
+8.9,
+"No one is typing...",
+1
+]
+],
+"check": [
+0,
+1.5,
+3.1,
+4.6,
+5.6,
+7.2,
+8.2,
+8.5,
+9.3,
+11,
+12.5,
+13.4,
+14.6,
+17.5
+],
+"heads": [
+[
+0,
+"“They're never wrong.”\nSo I went *all in.*"
+],
+[
+3.5,
+"Up. Up. Up.\n_I'm a genius._"
+],
+[
+8.4,
+"And then\n*this.*"
+],
+[
+13.3,
+"Thanks for the\n*late notice.*"
+],
+[
+16.1,
+"Their signal.\n*My money.*"
+]
+],
+"msgs": [
+{
+"t": -2,
+"who": "ego",
+"text": "Last signal: WIN"
+},
+{
+"t": -1,
+"who": "ego",
+"text": "Another WIN"
+},
+{
+"t": 1.1,
+"who": "ego",
+"text": "NEW SIGNAL. BUY NOW."
+},
+{
+"t": 2.2,
+"who": "me",
+"text": "All of it. Go."
+},
+{
+"t": 2.9,
+"who": "sys",
+"text": "YOU WENT ALL IN"
+},
+{
+"t": 4.0,
+"who": "ego",
+"from": "Big Dave",
+"col": "#7CC4FF",
+"text": "WE'RE FLYING",
+"typing": 0
+},
+{
+"t": 4.8,
+"who": "ego",
+"from": "Kev",
+"col": "#FF9F5A",
+"text": "Never wrong. NEVER.",
+"typing": 0
+},
+{
+"t": 5.6,
+"who": "me",
+"text": "Best money I ever spent."
+},
+{
+"t": 6.4,
+"who": "ego",
+"from": "Tino",
+"col": "#D3A4FF",
+"text": "MOOOOON",
+"typing": 0
+},
+{
+"t": 7.2,
+"who": "me",
+"text": "I'm looking at Lambos."
+},
+{
+"t": 9.4,
+"who": "me",
+"text": "Guys?"
+},
+{
+"t": 10.6,
+"who": "me",
+"text": "GUYS???"
+},
+{
+"t": 12.6,
+"who": "ego",
+"text": "CLOSE ALL POSITIONS",
+"typing": 0.9
+},
+{
+"t": 13.7,
+"who": "sys",
+"text": "TOO LATE"
+},
+{
+"t": 14.8,
+"who": "me",
+"text": "I paid for this."
+}
+],
+"me": [
+[
+-2,
+"calm"
+],
+[
+2.2,
+"greedy"
+],
+[
+5.6,
+"happy"
+],
+[
+7.2,
+"greedy"
+],
+[
+8.4,
+"panic"
+],
+[
+13.7,
+"gutted"
+]
+],
+"ego": [
+[
+-2,
+"smug"
+]
+],
+"price": [
+{
+"t": 0,
+"v": 0.22,
+"label": "Your account",
+"text": "€2,000",
+"color": "green"
+},
+{
+"t": 2.9,
+"v": 0.25,
+"label": "Your profit",
+"color": "green",
+"sign": "+",
+"count": [
+0,
+900,
+7
+]
+},
+{
+"t": 8.4,
+"v": 1,
+"label": "Your loss",
+"color": "red",
+"count": [
+0,
+1300,
+0.8
+]
+},
+{
+"t": 8.85,
+"v": 0.14,
+"end": 0.05,
+"label": "Your loss",
+"color": "red",
+"text": "−€1,300"
+}
+],
+"hits": [
+8.4,
+8.5,
+13.7
+],
+"mute": [
+8.4,
+12.4
+]
+}
