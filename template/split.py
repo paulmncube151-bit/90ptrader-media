@@ -1,4 +1,4 @@
-"""Split-screen Reels, and ego chat Reels when the file says "kind":"chat".
+"""Split-screen Reels, and ego chat Reels when the file says "kind":"chat", and true story Reels ("kind":"story").
   python3 template/split.py weeks/split-example.json out.mp4   (add --stills for a check sheet at /tmp/split.jpg)"""
 import sys,json,subprocess,shutil
 from pathlib import Path
@@ -22,5 +22,7 @@ for i,t in enumerate(D['hits'] if 'hits' in D else sorted({l[1] for q in D['pane
 for m in D.get('msgs',[]):   # soft message pop: his is higher, the ego's is lower
     if m['t']<0 or m['who']=='sys': continue
     u=np.arange(int(.12*sr))/sr;f=(880,1320) if m['who']=='me' else (520,390);w=np.sin(2*np.pi*np.where(u<.045,f[0],f[1])*u)*np.exp(-u*32)*np.minimum(1,u*500)*.20;k=int(m['t']*sr);w=w[:len(a)-k];a[k:k+len(w)]+=w[:,None]
+for i,t in enumerate(D.get('ticks',[])):   # story Reels: a button click per trade
+    u=np.arange(int(.05*sr))/sr;w=np.sin(2*np.pi*(1500 if i%2 else 1900)*u)*np.exp(-u*110)*np.minimum(1,u*900)*.17;j=int(t*sr);w=w[:len(a)-j];a[j:j+len(w)]+=w[:,None]
 a=np.tanh(a*1.05)*.92;wavfile.write(T/'b.wav',sr,(a*32767).astype('<i2'))
 subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(v),'-i',str(T/'b.wav'),'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',sys.argv[2]],check=True);print(sys.argv[2],L)

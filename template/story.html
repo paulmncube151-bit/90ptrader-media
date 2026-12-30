@@ -1,0 +1,37 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:AN;src:url(anton.ttf)}@font-face{font-family:WS;src:url(ws.woff2);font-weight:100 900}body{margin:0;background:#0E1424}</style><canvas id=c width=1080 height=1920 style="display:block"></canvas><script>
+// True story Reel: a balance, a trade counter, one small red cut per trade, and Trader P. See weeks/story-100-trades.json.
+const G='#2BD576',R='#FF4D5E',C='#F6EFDD',N='#0E1424',M='#A9B2C7',x=c.getContext('2d'),cl=v=>Math.max(0,Math.min(1,v)),E=v=>1-Math.pow(1-cl(v),3),I={};
+let D;async function setup(d){D=d;await Promise.all(['400 20px AN','700 20px WS'].map(f=>document.fonts.load(f)));await Promise.all([...new Set(D.faces.map(f=>f[1]))].map(n=>{I[n]=new Image();I[n].src=`faces/${n}.png`;return I[n].decode()}));return D.secs}
+const at=(a,t)=>a.filter(e=>t>=e[0]).pop();
+function rr(X,Y,w,h,r,f){x.fillStyle=f;x.beginPath();x.roundRect(X,Y,w,h,r);x.fill()}
+function txt(s,X,Y,f,col,al='left',max){x.font=f;x.fillStyle=col;x.textAlign=al;x.textBaseline='middle';x.fillText(s,X,Y,max)}
+const rnd=i=>{const v=Math.sin(i*127.1+11.7)*43758.5453;return v-Math.floor(v)};
+// balance after k trades: mostly small losses, a few small wins, zero after the last one
+const bal=k=>{const n=D.trades.length;if(k>=n)return 0;return D.peak*(1-Math.pow(k/n,.92))+(k?(rnd(k)-.5)*26*(1-k/n)*2:0)};
+function draw(t){x.fillStyle=N;x.fillRect(0,0,1080,1920);const T=D.trades,n=T.filter(v=>t>=v).length,hook=t<D.rise[0],since=n&&!hook?t-T[n-1]:9;
+ const h=at(D.heads,t),a=h[0]?E((t-h[0])/.18):1;x.save();x.translate(56,335);x.scale(.92+.08*a,.92+.08*a);const ls=h[1].split('\n');
+ ls.forEach((s,i)=>{let X=0;const y=(i-(ls.length-1)/2)*112;x.font='400 96px AN';for(const seg of s.split(/(\*[^*]+\*|_[^_]+_)/)){const m=seg[0]=='*'?R:seg[0]=='_'?G:C,v=(m==C?seg:seg.slice(1,-1)).toUpperCase();txt(v,X,y,'400 96px AN',m);X+=x.measureText(v).width}if(X>965)window.over=s});x.restore();
+ const Y=490,H=1070,fast=n>1&&T[n-1]-T[n-2]<.4&&n<T.length||n==T.length&&since<.05,sh=!fast&&since<.2?(1-since/.2)*9*Math.sin(since*95):0;x.save();x.translate(sh,0);rr(40,Y,1000,H,28,'#121B30');x.save();x.beginPath();x.roundRect(40,Y,1000,H,28);x.clip();
+ if(fast)rr(40,Y,1000,H,0,'rgba(255,77,94,.12)');else if(since<.25)rr(40,Y,1000,H,0,`rgba(255,77,94,${.22*(1-since/.25)})`); // steady tint when trades are fast: no strobing
+ // balance
+ const up=E((t-D.rise[0])/(D.rise[1]-D.rise[0])),end=hook||n>=T.length,prev=n?bal(n-1):D.peak,B=hook?0:n?prev+(bal(n)-prev)*E(since/.1):D.start+(D.peak-D.start)*up;
+ txt(hook?'TODAY':n||t>=D.day2?'THE NEXT DAY':'THE DAY BEFORE',84,Y+52,'800 34px WS',M);txt('€'+Math.round(B).toLocaleString('en-GB'),84,Y+162,'400 150px AN',end||n?R:t>D.rise[0]+.3?G:C);
+ // counter
+ const cnt=hook?T.length:n;if(cnt){txt(cnt==1?'TRADE':'TRADES',996,Y+52,'800 34px WS',M,'right');const z=fast?1.08:1+.16*(1-E(since/.12));x.save();x.translate(996,Y+162);x.scale(z,z);txt(''+cnt,0,0,'400 150px AN',C,'right');x.restore()}
+ else if(t>D.rise[0]+.5&&!n){const q=E((t-D.rise[0]-.5)/.25);x.save();x.translate(996,Y+162);x.scale(q,q);txt('+40%',0,0,'400 130px AN',G,'right');x.restore()}
+ // chart
+ const X0=84,X1=996,Ya=Y+282,Yb=Y+484;x.strokeStyle='#22304f';x.lineWidth=2;for(let i=0;i<4;i++){x.beginPath();x.moveTo(X0,Ya+i*67);x.lineTo(X1,Ya+i*67);x.stroke()}
+ x.lineWidth=8;x.lineJoin=x.lineCap='round';
+ if(!n&&!hook){x.strokeStyle=G;x.beginPath();let lx,ly;for(let i=0;i<=80*up;i++){const u=i/80;lx=X0+(X1-X0-14)*u;ly=Yb-(Yb-Ya)*(.08+.84*u*u+.035*Math.sin(u*23)*(1-u*.5));i?x.lineTo(lx,ly):x.moveTo(lx,ly)}x.stroke();if(lx){x.fillStyle=G;x.beginPath();x.arc(lx,ly,13,0,7);x.fill()}}
+ else{const V=k=>D.peak?bal(k)/D.peak:0,m=hook?T.length:n;x.strokeStyle=R;x.beginPath();for(let k=0;k<=m;k++){const X=X0+(X1-X0-14)*k/T.length,v=k==m&&!hook?B/D.peak:V(k),y=Yb-(Yb-Ya)*.92*v;
+  if(k&&k%4<2||k&&k<4){const pk=X-(X1-X0)/T.length*.5;x.lineTo(pk,Math.max(Ya-20,Yb-(Yb-Ya)*.92*V(k-1)-20-26*rnd(k+50)))}k?x.lineTo(X,y):x.moveTo(X,y)}x.stroke()}
+ // the cuts: one per trade
+ const m=hook?T.length:n;for(let i=0;i<T.length;i++){const X=92+(i%50)*18.25,y=Y+528+Math.floor(i/50)*54,on=i<m,f=on&&i==m-1&&!hook?E(since/.12):on?1:0;x.strokeStyle='#22304f';x.lineWidth=4;x.beginPath();x.moveTo(X+8,y-20);x.lineTo(X-2,y+20);x.stroke();if(f){x.strokeStyle=R;x.lineWidth=6;x.beginPath();x.moveTo(X+8,y-20);x.lineTo(X+8-10*f,y-20+40*f);x.stroke()}}
+ // buttons
+ if(t>=D.day2-.0&&!hook){['BUY','SELL'].forEach((s,i)=>{const on=fast?(Math.floor(t*3)%2==0)==(i==0):n&&since<.16&&(n%2==1)==(i==0),X=560+i*222,y=Y+700+(on?6:0),dim=n>=T.length&&since>.3;x.globalAlpha=dim?.3:1;rr(X,y,206,96,18,on?C:i?R:G);txt(s,X+103,y+51,'400 54px AN',N,'center');x.globalAlpha=1})}
+ // Trader P
+ const f=at(D.faces,t),pop=E((t-f[0])/.22),z=f[0]?.95+.05*pop:1,nerv=f[1]=='panic'?5*Math.sin(t*70):0,w=700;x.save();x.translate(290+nerv,Y+H+34);x.scale(z,z*(1+3*Math.sin(t*4)/900));x.drawImage(I[f[1]],0,0,876,800,-w/2+16,-w*800/876*.78,w*.82,w*800/876*.78);x.restore();
+ const q=at(D.says,t);if(q&&q[1]){const b=q[0]?E((t-q[0])/.16):1;x.font='700 44px WS';const L=q[1].split('\n'),W=Math.max(...L.map(s=>x.measureText(s).width))+56,hh=L.length*56+34;x.save();x.translate(560,Y+905);x.globalAlpha=b;x.scale(.9+.1*b,.9+.1*b);rr(0,-hh/2,W,hh,22,C);x.fillStyle=C;x.beginPath();x.moveTo(8,-18);x.lineTo(-34,-4);x.lineTo(8,18);x.fill();L.forEach((s,i)=>txt(s,28,(i-(L.length-1)/2)*56+2,'700 44px WS',N));x.restore();if(560+W>1030)window.over=q[1]}
+ x.restore();x.strokeStyle=!n&&!hook?G:R;x.lineWidth=5;x.beginPath();x.roundRect(40,Y,1000,H,28);x.stroke();x.restore();
+ txt('@90ptrader',56,1612,'600 32px WS',M);txt(D.foot||'',960,1612,'600 28px WS',M,'right')}
+</script>
