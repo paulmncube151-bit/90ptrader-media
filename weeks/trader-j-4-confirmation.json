@@ -1,0 +1,251 @@
+{
+"kind": "chat",
+"mentor": true,
+"contact": "TRADER J",
+"offline": 99,
+"foot": "Example chat",
+"hits": [],
+"secs": 20.6,
+"lesson": {
+"label": "Trader J explains",
+"title": "Wait for confirmation"
+},
+"check": [
+0,
+3,
+5,
+6.6,
+8.6,
+10.6,
+13,
+15,
+17,
+20.2
+],
+"heads": [
+[
+0,
+"“It's about to\n*break out!”*"
+],
+[
+5.4,
+"Almost is\n*not a signal.*"
+],
+[
+13.2,
+"Waiting is part\n_of the trade._"
+]
+],
+"msgs": [
+{
+"t": -1,
+"who": "me",
+"text": "It's about to break out!"
+},
+{
+"t": 1.3,
+"who": "ego",
+"text": "Did it close above?"
+},
+{
+"t": 2.7,
+"who": "me",
+"text": "Almost."
+},
+{
+"t": 3.9,
+"who": "ego",
+"text": "Almost is not a signal."
+},
+{
+"t": 5.4,
+"who": "ego",
+"text": "",
+"pic": {
+"dur": 3.4,
+"c": [
+[
+0.3,
+0.4,
+0.26,
+0.38
+],
+[
+0.38,
+0.5,
+0.36,
+0.47
+],
+[
+0.47,
+0.54,
+0.4,
+0.43
+],
+[
+0.43,
+0.56,
+0.41,
+0.53
+],
+[
+0.53,
+0.8,
+0.46,
+0.48
+],
+[
+0.48,
+0.52,
+0.34,
+0.38
+],
+[
+0.38,
+0.52,
+0.36,
+0.5
+],
+[
+0.5,
+0.75,
+0.48,
+0.73
+],
+[
+0.73,
+0.77,
+0.68,
+0.7
+],
+[
+0.7,
+0.72,
+0.59,
+0.68
+],
+[
+0.68,
+0.84,
+0.66,
+0.82
+],
+[
+0.82,
+0.97,
+0.8,
+0.95
+]
+],
+"lines": [
+{
+"y": 0.58,
+"col": "#FFC83D",
+"at": 0.6
+}
+],
+"marks": [
+{
+"i": 4,
+"y": 0.8,
+"dy": -28,
+"dx": -40,
+"text": "Only a wick: no",
+"col": "#FF4D5E",
+"at": 1.9
+},
+{
+"i": 7,
+"y": 0.77,
+"dy": -32,
+"dx": 45,
+"text": "Closed above",
+"col": "#2BD576",
+"at": 2.9
+},
+{
+"i": 9,
+"y": 0.58,
+"dy": 48,
+"dx": 30,
+"text": "Came back, held",
+"col": "#6DB8FF",
+"at": 3.6,
+"ring": 0
+}
+]
+}
+},
+{
+"t": 10.2,
+"who": "me",
+"text": "So I wait for the close?"
+},
+{
+"t": 11.7,
+"who": "ego",
+"text": "Close, retest, then enter."
+},
+{
+"t": 13.2,
+"who": "me",
+"text": "What if I miss it?"
+},
+{
+"t": 14.6,
+"who": "ego",
+"text": "Then you miss it."
+},
+{
+"t": 15.9,
+"who": "ego",
+"text": "You still have your money."
+},
+{
+"t": 17.3,
+"who": "me",
+"text": "That's annoying."
+},
+{
+"t": 18.5,
+"who": "ego",
+"text": "That's trading."
+}
+],
+"me": [
+[
+-2,
+"greedy"
+],
+[
+2.7,
+"smug"
+],
+[
+10.2,
+"calm"
+],
+[
+13.2,
+"panic"
+],
+[
+17.3,
+"angry"
+]
+],
+"ego": [
+[
+-2,
+"j_calm"
+],
+[
+3.9,
+"j_smug"
+],
+[
+18.5,
+"j_happy"
+]
+]
+}

@@ -1,0 +1,234 @@
+{
+"kind": "chat",
+"mentor": true,
+"contact": "TRADER J",
+"offline": 99,
+"foot": "Example chat",
+"hits": [],
+"secs": 19.4,
+"lesson": {
+"label": "Trader J explains",
+"title": "Respect the time frame"
+},
+"check": [
+0,
+3,
+5.2,
+7,
+8.6,
+10.4,
+12.4,
+14.5,
+16.5,
+19
+],
+"heads": [
+[
+0,
+"The 1-minute chart\n*fooled me.*"
+],
+[
+5.4,
+"Same coin.\n*Bigger picture.*"
+],
+[
+11.3,
+"Big chart: direction.\n_Small chart: entry._"
+]
+],
+"msgs": [
+{
+"t": -1,
+"who": "me",
+"text": "It's PUMPING! I'm buying!"
+},
+{
+"t": 1.4,
+"who": "ego",
+"text": "On which chart?"
+},
+{
+"t": 2.7,
+"who": "me",
+"text": "The 1 minute."
+},
+{
+"t": 4.0,
+"who": "ego",
+"text": "Open the 4 hour."
+},
+{
+"t": 5.4,
+"who": "ego",
+"text": "",
+"pic": {
+"dur": 2.6,
+"c": [
+[
+0.95,
+0.97,
+0.84,
+0.86
+],
+[
+0.86,
+0.9,
+0.76,
+0.78
+],
+[
+0.78,
+0.86,
+0.76,
+0.84
+],
+[
+0.84,
+0.85,
+0.66,
+0.68
+],
+[
+0.68,
+0.7,
+0.56,
+0.58
+],
+[
+0.58,
+0.66,
+0.56,
+0.64
+],
+[
+0.64,
+0.65,
+0.46,
+0.48
+],
+[
+0.48,
+0.5,
+0.36,
+0.38
+],
+[
+0.38,
+0.46,
+0.36,
+0.44
+],
+[
+0.44,
+0.45,
+0.24,
+0.26
+],
+[
+0.26,
+0.28,
+0.12,
+0.14
+],
+[
+0.14,
+0.22,
+0.13,
+0.21
+]
+],
+"marks": [
+{
+"i": 6,
+"y": 0.9,
+"dx": 60,
+"dy": 0,
+"text": "4 hour: falling",
+"col": "#FF4D5E",
+"at": 1.6
+},
+{
+"i": 11,
+"y": 0.18,
+"dx": -150,
+"dy": 24,
+"text": "Your \"pump\"",
+"col": "#FFC83D",
+"at": 2.9,
+"ring": 30
+}
+]
+}
+},
+{
+"t": 9.4,
+"who": "me",
+"text": "Oh. It's falling off a cliff."
+},
+{
+"t": 11.3,
+"who": "ego",
+"text": "Big chart picks the direction."
+},
+{
+"t": 12.9,
+"who": "ego",
+"text": "Small chart picks the entry."
+},
+{
+"t": 14.5,
+"who": "me",
+"text": "I've been doing it backwards."
+},
+{
+"t": 15.9,
+"who": "ego",
+"text": "For how long?"
+},
+{
+"t": 17.1,
+"who": "me",
+"text": "Next question."
+}
+],
+"me": [
+[
+-2,
+"greedy"
+],
+[
+4.0,
+"calm"
+],
+[
+9.4,
+"panic"
+],
+[
+14.5,
+"gutted"
+],
+[
+17.1,
+"smug"
+]
+],
+"ego": [
+[
+-2,
+"j_calm"
+],
+[
+4.0,
+"j_smug"
+],
+[
+11.3,
+"j_calm"
+],
+[
+15.9,
+"j_smug"
+]
+]
+}

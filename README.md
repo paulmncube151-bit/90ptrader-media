@@ -47,13 +47,17 @@ One every Wednesday. Episodes, in this order (tick them off as they are approved
 3. Revenge trading: "We're not ending the day red."
 4. Trading too big: "Small size is for small people."
 5. Closing winners early: "Grab the €10. Quick."
-6. Beginner's luck: "Three wins. Quit your job."
+6. DONE, Wed 20 January 2027 ("We finally figured out trading", variance): `weeks/ego-figured-it-out.json`. "I'm quitting my day job."
 7. Too many indicators: "One more line on the chart."
 8. Not journaling: "Don't write that one down."
 9. Ending: he answers "No setup. No trade." and blocks his ego. Leads to the book.
+Also done, Wed 13 January 2027: "What if it stops me out then flies?" `weeks/ego-stop-then-flies.json`.
 After that, write new episodes. Give each one a different punchline, not always the ego going offline.
 
 Trader P messages his ego. One pitfall per Reel: the ego pushes, he resists, he gives in, it goes wrong, the ego goes offline or changes the subject. Copy `weeks/chat-example.json` (`"kind":"chat"`), then use `template/split.py` as above. Keep messages under 30 characters. Never copy a real messaging app's look.
+
+## Trader J, the mentor (approved by the author, 31 December 2026)
+Trader J helps Trader P get better: some Reels encourage, others explain one basic. Blue hoodie, short beard, no hat. Fridays from 15 January to 5 February 2027; split screens return on 12 February. Same chat builder with `"mentor":true`; `lesson` replaces the price strip and `pic` sends a chart. Copy `weeks/trader-j-2-liquidity.json`. Never publish anything that says who he is.
 
 ## True stories (approved by the author, 30 December 2026)
 Real mistakes from the author's own trading, for the Monday slot. `"kind":"story"`: copy `weeks/story-100-trades.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Use only what the author told you; mark made-up euro amounts as examples on screen. A group chat story: copy `weeks/story-signal-group.json` (`"kind":"chat","group":true`; `from` names a member, `party` is confetti, `crash` shakes the screen, `mute` drops the music). Never flash the picture faster than three times a second.
@@ -95,12 +99,20 @@ Week of 2027-01-04 (approved 29 December 2026):
 
 Week of 2027-01-11:
 1. Up 40% yesterday. €0 today. (true story 1, approved 30 December 2026)
+2. What if it stops me out then flies? (ego chat 2, approved 31 December 2026)
+3. The day I almost quit trading. (Trader J 1, approved 31 December 2026)
 
 Week of 2027-01-18:
 1. "They're never wrong." So I went all in. (true story 2, approved 30 December 2026)
+2. We finally figured out trading. (ego chat 3, approved 31 December 2026)
+3. Why does price hit my stop first? (Trader J 2, approved 31 December 2026)
 
 Week of 2027-01-25:
 1. Don't buy this book if you want signals. (sales, moved here on 30 December 2026)
+3. The 1-minute chart fooled me. (Trader J 3, approved 31 December 2026)
+
+Week of 2027-02-01:
+3. It's about to break out! (Trader J 4, approved 31 December 2026)
 
 ## Hooks to build next
 "I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)

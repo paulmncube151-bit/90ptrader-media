@@ -1,0 +1,242 @@
+{
+"kind": "chat",
+"mentor": true,
+"contact": "TRADER J",
+"offline": 99,
+"foot": "Example chat",
+"hits": [],
+"secs": 20.4,
+"lesson": {
+"label": "Trader J explains",
+"title": "Liquidity levels"
+},
+"check": [
+0,
+3.5,
+6.6,
+8,
+9.3,
+10.8,
+13,
+16,
+17.5,
+20
+],
+"heads": [
+[
+0,
+"Why does price\n*hit my stop first?*"
+],
+[
+6.2,
+"Everyone's stop was\n*in one place.*"
+],
+[
+14.6,
+"Let it sweep.\n_Then look._"
+]
+],
+"msgs": [
+{
+"t": -1,
+"who": "me",
+"text": "It hit my stop. THEN it flew."
+},
+{
+"t": 1.4,
+"who": "ego",
+"text": "Where was your stop?"
+},
+{
+"t": 2.8,
+"who": "me",
+"text": "Just under the old low."
+},
+{
+"t": 4.4,
+"who": "ego",
+"text": "So was everyone else's."
+},
+{
+"t": 6.2,
+"who": "ego",
+"text": "",
+"pic": {
+"dur": 2.6,
+"c": [
+[
+0.8,
+0.84,
+0.66,
+0.68
+],
+[
+0.68,
+0.7,
+0.45,
+0.48
+],
+[
+0.48,
+0.5,
+0.3,
+0.42
+],
+[
+0.42,
+0.62,
+0.4,
+0.6
+],
+[
+0.6,
+0.7,
+0.56,
+0.66
+],
+[
+0.66,
+0.68,
+0.44,
+0.47
+],
+[
+0.47,
+0.5,
+0.3,
+0.4
+],
+[
+0.4,
+0.58,
+0.38,
+0.55
+],
+[
+0.55,
+0.57,
+0.4,
+0.42
+],
+[
+0.42,
+0.44,
+0.08,
+0.36
+],
+[
+0.36,
+0.6,
+0.34,
+0.58
+],
+[
+0.58,
+0.8,
+0.56,
+0.78
+],
+[
+0.78,
+0.97,
+0.74,
+0.95
+]
+],
+"lines": [
+{
+"y": 0.28,
+"col": "#FFC83D",
+"at": 0.9
+}
+],
+"marks": [
+{
+"i": 4,
+"y": 0.28,
+"dy": 34,
+"text": "Everyone's stops",
+"col": "#FFC83D",
+"at": 1.2
+},
+{
+"i": 9,
+"y": 0.12,
+"dx": 125,
+"dy": 0,
+"text": "Swept",
+"col": "#FF4D5E",
+"at": 2.6,
+"ring": 24
+}
+]
+}
+},
+{
+"t": 10.2,
+"who": "ego",
+"text": "Lots of stops = liquidity."
+},
+{
+"t": 11.8,
+"who": "ego",
+"text": "Price often grabs it, then turns."
+},
+{
+"t": 13.4,
+"who": "me",
+"text": "So I was the liquidity?"
+},
+{
+"t": 14.8,
+"who": "ego",
+"text": "We all were once."
+},
+{
+"t": 16.3,
+"who": "ego",
+"text": "Wait for the sweep first."
+},
+{
+"t": 17.8,
+"who": "me",
+"text": "I feel used."
+}
+],
+"me": [
+[
+-2,
+"angry"
+],
+[
+2.8,
+"calm"
+],
+[
+13.4,
+"panic"
+],
+[
+17.8,
+"gutted"
+]
+],
+"ego": [
+[
+-2,
+"j_calm"
+],
+[
+4.4,
+"j_smug"
+],
+[
+14.8,
+"j_happy"
+],
+[
+16.3,
+"j_calm"
+]
+]
+}

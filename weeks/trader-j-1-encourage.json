@@ -1,0 +1,132 @@
+{
+"kind": "chat",
+"mentor": true,
+"contact": "TRADER J",
+"offline": 99,
+"foot": "Example chat",
+"hits": [],
+"secs": 18.6,
+"lesson": {
+"label": "Trader P's week",
+"title": "6 losses in a row",
+"col": "red"
+},
+"check": [
+0,
+3.5,
+6.5,
+9.5,
+11.5,
+13.2,
+15.4,
+18.3
+],
+"heads": [
+[
+0,
+"The day I almost\n*quit trading.*"
+],
+[
+7.4,
+"Losing isn't\n_always wrong._"
+],
+[
+15.3,
+"Every trader needs\n_a Trader J._"
+]
+],
+"msgs": [
+{
+"t": -1,
+"who": "me",
+"text": "I'm done. I quit."
+},
+{
+"t": 1.3,
+"who": "ego",
+"text": "What happened?"
+},
+{
+"t": 2.6,
+"who": "me",
+"text": "6 losses in a row."
+},
+{
+"t": 4.1,
+"who": "ego",
+"text": "Did you follow your rules?"
+},
+{
+"t": 5.7,
+"who": "me",
+"text": "On 5 of them."
+},
+{
+"t": 7.4,
+"who": "ego",
+"text": "Then that's 5 good trades."
+},
+{
+"t": 8.9,
+"who": "me",
+"text": "But I lost money!"
+},
+{
+"t": 10.4,
+"who": "ego",
+"text": "Good trades can lose."
+},
+{
+"t": 11.7,
+"who": "ego",
+"text": "Bad trades can win."
+},
+{
+"t": 13.2,
+"who": "ego",
+"text": "Fix the one. Keep the five."
+},
+{
+"t": 14.8,
+"who": "me",
+"text": "...same time tomorrow?"
+},
+{
+"t": 16.1,
+"who": "ego",
+"text": "I'll be here."
+}
+],
+"me": [
+[
+-2,
+"gutted"
+],
+[
+8.9,
+"angry"
+],
+[
+11.7,
+"calm"
+],
+[
+14.8,
+"happy"
+]
+],
+"ego": [
+[
+-2,
+"j_calm"
+],
+[
+7.4,
+"j_smug"
+],
+[
+16.1,
+"j_happy"
+]
+]
+}
