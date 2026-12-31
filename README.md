@@ -4,6 +4,7 @@ Template, artwork and weekly videos for @90ptrader. Trader P and his artwork bel
 Fonts: Anton, Work Sans and Caveat, under the SIL Open Font License.
 
 ## The week (three Reels, as the author asked on 29 December 2026)
+Where they go (author's choice, 31 December 2026, to stay under 20 Metricool posts a month): TikTok gets every Reel, Instagram the best 6 of the month, both through Metricool. Facebook and YouTube are uploaded by hand from a monthly pack.
 Monday: a usual Reel, rotating authority, authority, sales. Wednesday: an ego chat. Friday: a split screen.
 
 ## Make a week
