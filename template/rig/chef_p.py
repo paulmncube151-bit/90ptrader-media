@@ -1,8 +1,8 @@
 """Chef P, the mentor, from Cook and Go Home: Trader P's drawing style, with chef whites,
-short curly hair, a goatee on the chin and no moustache. Takes over from Trader J.
+short curly hair, a goatee on the chin and no moustache. Uses the mouth of the base drawing: don't redraw it. Takes over from Trader J.
   python3 template/rig/chef_p.py   ->  template/faces/c_calm.png, c_smug.png, c_happy.png"""
 from pathlib import Path
-import numpy as np, cv2
+import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 F=Path(__file__).resolve().parent.parent/'faces';S=3
 def curve(q,k=12):
@@ -52,18 +52,10 @@ for n in('calm','smug','happy'):
             t0=q_.uniform(0,360);rr=q_.uniform(4,7);d.arc([(x-rr)*S,(y-rr)*S,(x+rr)*S,(y+rr)*S],t0,t0+200,fill=(58,42,36,255),width=5)
     # goatee on the chin only
     chin=curve([(478,474),(500,470),(526,476),(552,470),(574,466)])+curve([(574,466),(582,484),(570,508),(536,530),(498,526),(474,506),(468,488),(478,474)])
-    LIP,LL,LK=(146,80,62,255),(190,114,94,255),(24,10,8,255)
     m=Image.new('L',(w,h));md=ImageDraw.Draw(m);md.polygon(chin,fill=255)
     line(d,curve([(612,384),(607,414),(598,440),(582,468),(566,494)]),K,7)          # clean jaw line
     d.polygon(P(chin),fill=HB);q_=np.random.default_rng(4)
     for _ in range(260):
         x,y=q_.uniform(440,606),q_.uniform(396,528)
         if all(0<=x+i<w and m.getpixel((int(x+i),int(y+j))) for i,j in((-2,-2),(3,7))): line(d,[(x,y),(x+q_.uniform(-1,2),y+q_.uniform(3,6))],(78,50,38,200),1.4)
-    if n!='happy':                                                       # paint out the old mouth, then draw fuller lips
-        b=np.asarray(im).copy();hole=np.zeros((h,w),np.uint8);cv2.fillPoly(hole,[np.array([(440,402),(470,398),(500,404),(560,404),(582,404),(588,424),(578,452),(556,464),(500,464),(446,440)])],255)
-        fx=cv2.inpaint(b[...,:3].copy(),hole,7,cv2.INPAINT_TELEA);sm=cv2.GaussianBlur(fx,(0,0),7);kk=cv2.GaussianBlur(hole,(0,0),4)[...,None]/255.
-        b[...,:3]=(fx*(1-kk)+sm*kk).astype('uint8');im=Image.fromarray(b)
-        k=-7 if n=='smug' else -1
-        t_=curve([(472,431),(498,423),(521,426),(544,421),(580,427+k)]);mi=curve([(472,431),(502,435),(524,434),(552,434),(580,427+k)]);lo=curve([(580,427+k),(556,449),(522,455),(492,449),(472,431)])
-        d.polygon(P(t_+mi[::-1]),fill=LIP);d.polygon(P(mi+lo),fill=LL);line(d,mi,LK,4.5);line(d,lo,LK,2.5)
     im.alpha_composite(A.resize((w,h),Image.LANCZOS));im.save(F/f'c_{n}.png')

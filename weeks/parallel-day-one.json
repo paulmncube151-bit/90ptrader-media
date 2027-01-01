@@ -1,0 +1,241 @@
+{
+ "kind": "parallel",
+ "secs": 14.4,
+ "foot": "Example story",
+ "hits": [
+  3.5
+ ],
+ "ticks": [
+  2.9,
+  5.8,
+  8.7,
+  11.4
+ ],
+ "check": [
+  1.5,
+  2.7,
+  4.6,
+  5.6,
+  7.2,
+  8.5,
+  10.3,
+  11.3,
+  12.2,
+  14
+ ],
+ "heads": [
+  [
+   0,
+   "Kitchen, day 1.\nTrading, *day 1.*"
+  ],
+  [
+   2.9,
+   "Everyone burns\n*the first one.*"
+  ],
+  [
+   5.8,
+   "One tries again.\n*One buys a shortcut.*"
+  ],
+  [
+   8.7,
+   "It's never too late\n_to say this._"
+  ],
+  [
+   11.4,
+   "Be a beginner\n_on purpose._"
+  ]
+ ],
+ "panels": [
+  {
+   "name": "CHEF P",
+   "good": true,
+   "tags": [
+    [
+     0,
+     "DAY 1"
+    ],
+    [
+     2.9,
+     "FIRST MISTAKE"
+    ],
+    [
+     5.8,
+     "NEXT DAY"
+    ],
+    [
+     8.7,
+     "YEAR 8"
+    ]
+   ],
+   "art": [
+    [
+     0,
+     "potatoes"
+    ],
+    [
+     2.9,
+     "burnt"
+    ],
+    [
+     5.8,
+     "again"
+    ],
+    [
+     8.7,
+     "plate"
+    ]
+   ],
+   "faces": [
+    [
+     0,
+     "c_calm"
+    ],
+    [
+     5.8,
+     "c_smug"
+    ],
+    [
+     8.7,
+     "c_calm"
+    ],
+    [
+     11.4,
+     "c_happy"
+    ]
+   ],
+   "says": [
+    [
+     0,
+     "Teach me."
+    ],
+    [
+     2.9,
+     ""
+    ],
+    [
+     3.5,
+     "What did I do wrong?"
+    ],
+    [
+     5.8,
+     ""
+    ],
+    [
+     6.2,
+     "Again, chef."
+    ],
+    [
+     8.7,
+     ""
+    ],
+    [
+     9.1,
+     "Still learning."
+    ],
+    [
+     11.4,
+     "Grab a peeler."
+    ]
+   ]
+  },
+  {
+   "name": "TRADER P",
+   "tags": [
+    [
+     0,
+     "DAY 1"
+    ],
+    [
+     2.9,
+     "FIRST MISTAKE"
+    ],
+    [
+     5.8,
+     "NEXT DAY"
+    ],
+    [
+     8.7,
+     "YEAR 8"
+    ]
+   ],
+   "art": [
+    [
+     0,
+     "moon"
+    ],
+    [
+     2.9,
+     "double"
+    ],
+    [
+     5.8,
+     "lines"
+    ],
+    [
+     8.7,
+     "small"
+    ],
+    [
+     11.9,
+     "potatoes"
+    ]
+   ],
+   "faces": [
+    [
+     0,
+     "greedy"
+    ],
+    [
+     2.9,
+     "angry"
+    ],
+    [
+     5.8,
+     "smug"
+    ],
+    [
+     8.7,
+     "calm"
+    ],
+    [
+     11.9,
+     "happy"
+    ]
+   ],
+   "says": [
+    [
+     0.7,
+     "Make me rich."
+    ],
+    [
+     2.9,
+     ""
+    ],
+    [
+     4,
+     "Double it!"
+    ],
+    [
+     5.8,
+     ""
+    ],
+    [
+     6.9,
+     "New strategy!"
+    ],
+    [
+     8.7,
+     ""
+    ],
+    [
+     9.9,
+     "OK. Teach me."
+    ],
+    [
+     12.3,
+     "Yes, chef."
+    ]
+   ]
+  }
+ ]
+}

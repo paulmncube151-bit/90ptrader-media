@@ -64,6 +64,9 @@ Trader J helps Trader P get better: some Reels encourage, others explain one bas
 ## Chef P, the mentor from 12 February 2027 (approved by the author, 1 January 2027)
 Chef P, from Cook and Go Home, fixes Trader P's trading with kitchen wisdom. Calm, dry, few words; he never shouts and gets the last line. Chef whites, short curly hair, a goatee, no moustache, no cap. Faces `c_calm`, `c_smug`, `c_happy`, drawn by `template/rig/chef_p.py`. Same chat builder with `"mentor":true`: copy `weeks/chef-p-1-close-the-kitchen.json`. Keep messages under 30 characters.
 
+## Parallels: kitchen and charts side by side (approved by the author, 1 January 2027)
+Chef P on top, Trader P below, living the same moments. Copy `weeks/parallel-day-one.json` (`"kind":"parallel"`), then `template/split.py` as above. Each panel has `tags`, `art`, `faces` and `says`, all as [time, value]; clear the speech with "" when the scene changes. The drawings are in `ART` in `template/parallel.html`. Both of them learn; the joke never lands on the one who failed.
+
 ## True stories (approved by the author, 30 December 2026)
 Real mistakes from the author's own trading, for the Monday slot. `"kind":"story"`: copy `weeks/story-100-trades.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Use only what the author told you; mark made-up euro amounts as examples on screen. A group chat story: copy `weeks/story-signal-group.json` (`"kind":"chat","group":true`; `from` names a member, `party` is confetti, `crash` shakes the screen, `mute` drops the music). Never flash the picture faster than three times a second.
 
@@ -122,6 +125,12 @@ Week of 2027-02-01:
 
 Week of 2027-02-08:
 3. What time does your kitchen close? (Chef P 1, approved 1 January 2027)
+
+Week of 2027-02-15:
+3. Kitchen, day 1. Trading, day 1. (parallel 1, approved 1 January 2027)
+
+Week of 2027-02-22:
+3. One got a jacket. One got funded. (parallel 2, approved 1 January 2027)
 
 ## Hooks to build next
 "I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)
