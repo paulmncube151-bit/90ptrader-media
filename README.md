@@ -49,11 +49,11 @@ One every Wednesday. Episodes, in this order (tick them off as they are approved
 4. Trading too big: "Small size is for small people."
 5. Closing winners early: "Grab the €10. Quick."
 6. DONE, Wed 20 January 2027 ("We finally figured out trading", variance): `weeks/ego-figured-it-out.json`. "I'm quitting my day job."
-7. DONE, Wed 3 February 2027: `weeks/ego-lambo.json`. "I'm going Lambo shopping." Jokes land on the ego's plan, never on being short of money.
 7. Too many indicators: "One more line on the chart."
 8. Not journaling: "Don't write that one down."
 9. Ending: he answers "No setup. No trade." and blocks his ego. Leads to the book.
 Also done, Wed 13 January 2027: "What if it stops me out then flies?" `weeks/ego-stop-then-flies.json`.
+Also done, Wed 3 February 2027: `weeks/ego-lambo.json`. "I'm going Lambo shopping." Jokes land on the ego's plan, never on being short of money.
 After that, write new episodes. Give each one a different punchline, not always the ego going offline.
 
 Trader P messages his ego. One pitfall per Reel: the ego pushes, he resists, he gives in, it goes wrong, the ego goes offline or changes the subject. Copy `weeks/chat-example.json` (`"kind":"chat"`), then use `template/split.py` as above. Keep messages under 30 characters. Never copy a real messaging app's look.
