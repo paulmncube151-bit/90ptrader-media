@@ -59,7 +59,10 @@ After that, write new episodes. Give each one a different punchline, not always 
 Trader P messages his ego. One pitfall per Reel: the ego pushes, he resists, he gives in, it goes wrong, the ego goes offline or changes the subject. Copy `weeks/chat-example.json` (`"kind":"chat"`), then use `template/split.py` as above. Keep messages under 30 characters. Never copy a real messaging app's look.
 
 ## Trader J, the mentor (approved by the author, 31 December 2026)
-Trader J helps Trader P get better: some Reels encourage, others explain one basic. Blue hoodie, short beard, no hat. Fridays from 15 January to 5 February 2027; split screens return on 12 February. Same chat builder with `"mentor":true`; `lesson` replaces the price strip and `pic` sends a chart. Copy `weeks/trader-j-2-liquidity.json`. Never publish anything that says who he is.
+Trader J helps Trader P get better: some Reels encourage, others explain one basic. Blue hoodie, short beard, no hat. Fridays from 15 January to 5 February 2027; Chef P takes over from 12 February, so make no new Trader J Reels. Same chat builder with `"mentor":true`; `lesson` replaces the price strip and `pic` sends a chart. Copy `weeks/trader-j-2-liquidity.json`. Never publish anything that says who he is.
+
+## Chef P, the mentor from 12 February 2027 (approved by the author, 1 January 2027)
+Chef P, from Cook and Go Home, fixes Trader P's trading with kitchen wisdom. Calm, dry, few words; he never shouts and gets the last line. Chef whites, short curly hair, a goatee, no moustache, no cap. Faces `c_calm`, `c_smug`, `c_happy`, drawn by `template/rig/chef_p.py`. Same chat builder with `"mentor":true`: copy `weeks/chef-p-1-close-the-kitchen.json`. Keep messages under 30 characters.
 
 ## True stories (approved by the author, 30 December 2026)
 Real mistakes from the author's own trading, for the Monday slot. `"kind":"story"`: copy `weeks/story-100-trades.json`, then `python3 template/split.py FILE out.mp4` (`--stills` first). Use only what the author told you; mark made-up euro amounts as examples on screen. A group chat story: copy `weeks/story-signal-group.json` (`"kind":"chat","group":true`; `from` names a member, `party` is confetti, `crash` shakes the screen, `mute` drops the music). Never flash the picture faster than three times a second.
@@ -116,6 +119,9 @@ Week of 2027-01-25:
 Week of 2027-02-01:
 2. My ego is going Lambo shopping. (ego chat, approved 1 January 2027)
 3. It's about to break out! (Trader J 4, approved 31 December 2026)
+
+Week of 2027-02-08:
+3. What time does your kitchen close? (Chef P 1, approved 1 January 2027)
 
 ## Hooks to build next
 "I just need to make it back." (9) · The most dangerous trade is after a win. (3) · You don't need another indicator. You need a nap. (5) · If he's so rich, why's he selling a €49 course? (1) · How to spot a fake guru in 10 seconds (2) · You didn't miss the trade. It missed you. (8) · 4 signs your trade is too big (7) · Pause this before your next trade: 5 questions (4) · Regulators checked. Most trading accounts lose. (12) · What a good losing day looks like (6) · Which of the 12 mistakes is yours? (all)

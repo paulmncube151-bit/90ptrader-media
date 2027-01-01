@@ -1,0 +1,6 @@
+{"kind":"chat","mentor":true,"contact":"CHEF P","offline":99,"foot":"Example chat","hits":[],"secs":18.6,
+"lesson":{"label":"Trader P, 3am","title":"Still trading","col":"red"},
+"check":[0,3.2,6.2,8.6,11,13,15.6,18.3],
+"heads":[[0,"What time does\n*your kitchen close?*"],[7.2,"More cooking won't\n*fix burnt food.*"],[15.4,"Do the work.\n_Then go home._"]],
+"msgs":[{"t":-1,"who":"me","text":"I'm down. I'm not stopping."},{"t":1.3,"who":"ego","text":"What time do you close?"},{"t":2.8,"who":"me","text":"Close? I don't close."},{"t":4.3,"who":"ego","text":"So you burnt the food..."},{"t":5.7,"who":"ego","text":"...and you're still cooking?"},{"t":7.2,"who":"me","text":"The next one could be good."},{"t":8.9,"who":"ego","text":"It's 3am. Who's hungry?"},{"t":10.6,"who":"me","text":"...me?"},{"t":12,"who":"ego","text":"Turn the stove off."},{"t":13.6,"who":"me","text":"And then what?"},{"t":15.4,"who":"ego","text":"Cook and go home."}],
+"me":[[-2,"angry"],[7.2,"greedy"],[10.6,"gutted"],[13.6,"calm"]],"ego":[[-2,"c_calm"],[4.3,"c_smug"],[15.4,"c_happy"]]}
