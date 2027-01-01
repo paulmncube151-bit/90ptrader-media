@@ -49,6 +49,7 @@ One every Wednesday. Episodes, in this order (tick them off as they are approved
 4. Trading too big: "Small size is for small people."
 5. Closing winners early: "Grab the €10. Quick."
 6. DONE, Wed 20 January 2027 ("We finally figured out trading", variance): `weeks/ego-figured-it-out.json`. "I'm quitting my day job."
+7. DONE, Wed 3 February 2027: `weeks/ego-lambo.json`. "I'm going Lambo shopping." Jokes land on the ego's plan, never on being short of money.
 7. Too many indicators: "One more line on the chart."
 8. Not journaling: "Don't write that one down."
 9. Ending: he answers "No setup. No trade." and blocks his ego. Leads to the book.
@@ -113,6 +114,7 @@ Week of 2027-01-25:
 3. The 1-minute chart fooled me. (Trader J 3, approved 31 December 2026)
 
 Week of 2027-02-01:
+2. My ego is going Lambo shopping. (ego chat, approved 1 January 2027)
 3. It's about to break out! (Trader J 4, approved 31 December 2026)
 
 ## Hooks to build next

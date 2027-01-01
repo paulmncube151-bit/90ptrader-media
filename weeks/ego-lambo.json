@@ -1,0 +1,174 @@
+{
+ "kind": "chat",
+ "secs": 21.4,
+ "foot": "Example numbers",
+ "contact": "MY EGO",
+ "offline": 99,
+ "check": [
+  0,
+  2,
+  5,
+  6.8,
+  8.3,
+  9.8,
+  11.8,
+  13.6,
+  15.6,
+  17.4,
+  19,
+  21.3
+ ],
+ "heads": [
+  [
+   0,
+   "My ego is going\n*Lambo shopping.*"
+  ],
+  [
+   4.4,
+   "€10k to €1 million.\n*In a month.*"
+  ],
+  [
+   11.2,
+   "When everything\ngoes _up..._"
+  ],
+  [
+   18.3,
+   "Keep your\n_size small._"
+  ]
+ ],
+ "msgs": [
+  {
+   "t": -1,
+   "who": "ego",
+   "text": "I'm going Lambo shopping."
+  },
+  {
+   "t": 1.6,
+   "who": "me",
+   "text": "With what money?"
+  },
+  {
+   "t": 3.2,
+   "who": "ego",
+   "text": "We'll have €1 MILLION."
+  },
+  {
+   "t": 4.5,
+   "who": "ego",
+   "text": "By the end of the month."
+  },
+  {
+   "t": 6.3,
+   "who": "me",
+   "text": "We have €10k."
+  },
+  {
+   "t": 7.9,
+   "who": "ego",
+   "text": "Exactly."
+  },
+  {
+   "t": 9.2,
+   "who": "ego",
+   "text": "Every trade I touch goes up."
+  },
+  {
+   "t": 11.2,
+   "who": "me",
+   "text": "EVERY coin is going up."
+  },
+  {
+   "t": 12.9,
+   "who": "me",
+   "text": "A 5-year-old would be up."
+  },
+  {
+   "t": 15.0,
+   "who": "ego",
+   "text": "So what colour?"
+  },
+  {
+   "t": 16.8,
+   "who": "me",
+   "text": "Ask the 5-year-old."
+  },
+  {
+   "t": 18.3,
+   "who": "me",
+   "text": "He's got one in his toy box."
+  }
+ ],
+ "me": [
+  [
+   -2,
+   "calm"
+  ],
+  [
+   6.3,
+   "smug"
+  ],
+  [
+   11.2,
+   "calm"
+  ],
+  [
+   16.8,
+   "smug"
+  ],
+  [
+   18.3,
+   "happy"
+  ]
+ ],
+ "ego": [
+  [
+   -2,
+   "greedy"
+  ],
+  [
+   3.2,
+   "happy"
+  ],
+  [
+   7.9,
+   "smug"
+  ],
+  [
+   9.2,
+   "greedy"
+  ],
+  [
+   15,
+   "happy"
+  ],
+  [
+   18.3,
+   "gutted"
+  ]
+ ],
+ "price": [
+  {
+   "t": 0,
+   "v": 0.35,
+   "label": "Account",
+   "text": "€10,000",
+   "color": "green"
+  },
+  {
+   "t": 9.2,
+   "v": 0.5,
+   "label": "Account",
+   "text": "€10,400",
+   "color": "green"
+  },
+  {
+   "t": 11.2,
+   "v": 0.62,
+   "label": "Account",
+   "text": "€10,700",
+   "color": "green",
+   "end": 0.7
+  }
+ ],
+ "hits": []
+}
